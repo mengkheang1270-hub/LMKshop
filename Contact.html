@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us</title>
+    <link rel="icon" href="icon/LMK LOGO .png" />
+    <link rel="stylesheet" href="style.css" />
+    <!-- Font Awesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+
+    <!-- <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, Helvetica, sans-serif;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        background: #fff;
+        color: #333;
+      }
+
+      /* ================= CONTAINER ================= */
+
+      .contact-page {
+        width: 90%;
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 30px 0 50px;
+      }
+
+      /* ================= TITLE ================= */
+
+      .title {
+        text-align: center;
+        font-size: 18px;
+        margin-bottom: 15px;
+        position: relative;
+      }
+
+      .title::after {
+        content: "";
+        display: block;
+        width: 30px;
+        height: 2px;
+        background: #4361ee;
+        margin: 5px auto 0;
+      }
+
+      /* ================= OPERATING HOURS ================= */
+
+      .hours {
+        margin-bottom: 25px;
+      }
+
+      .hours-row {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        border-bottom: 1px solid #eee;
+        padding: 9px 5px;
+        font-size: 11px;
+      }
+
+      .hours-row .time {
+        color: #4361ee;
+        font-weight: bold;
+      }
+
+      .hours-row .closed {
+        color: red;
+      }
+
+      /* ================= ABOUT ================= */
+
+      .about {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      .profile-img {
+        width: 75px;
+        height: 75px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 2px solid #ddd;
+        margin: 8px 0;
+      }
+
+      .about-name {
+        font-size: 10px;
+        margin-bottom: 8px;
+      }
+
+      .about-text {
+        max-width: 900px;
+        margin: auto;
+        font-size: 9px;
+        line-height: 1.5;
+        color: #666;
+      }
+
+      /* ================= BUTTON ================= */
+
+      .contact-btn {
+        display: inline-block;
+        margin-top: 15px;
+        background: #ff4545;
+        color: white;
+        padding: 7px 18px;
+        border-radius: 20px;
+        text-decoration: none;
+        font-size: 9px;
+        font-weight: bold;
+        box-shadow: 0 3px 8px rgba(255, 69, 69, 0.25);
+      }
+
+      .contact-btn:hover {
+        background: #e73333;
+      }
+
+      /* ================= SOCIAL ================= */
+
+      .social {
+        display: flex;
+        justify-content: center;
+        gap: 28px;
+        margin: 18px 0;
+      }
+
+      .social a {
+        color: #111;
+        font-size: 13px;
+        text-decoration: none;
+        transition: 0.3s;
+      }
+
+      .social a:hover {
+        color: #4361ee;
+        transform: translateY(-2px);
+      }
+
+      /* ================= FORM ================= */
+
+      .question-box {
+        background: #f8f9ff;
+        border-radius: 8px;
+        padding: 15px;
+        box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+        margin-bottom: 15px;
+      }
+
+      .question-box h3 {
+        font-size: 12px;
+        margin-bottom: 10px;
+      }
+
+      .form-group {
+        margin-bottom: 8px;
+      }
+
+      .form-group label {
+        display: block;
+        font-size: 8px;
+        margin-bottom: 4px;
+      }
+
+      .form-group input,
+      .form-group select,
+      .form-group textarea {
+        width: 100%;
+        border: 1px solid #ccc;
+        border-radius: 3px;
+        padding: 7px;
+        font-size: 8px;
+        outline: none;
+        background: white;
+      }
+
+      .form-group input:focus,
+      .form-group select:focus,
+      .form-group textarea:focus {
+        border-color: #4361ee;
+      }
+
+      .form-group textarea {
+        height: 60px;
+        resize: vertical;
+      }
+
+      .send-btn {
+        width: 100%;
+        border: none;
+        background: #4361ee;
+        color: white;
+        padding: 7px;
+        border-radius: 4px;
+        font-size: 8px;
+        font-weight: bold;
+        cursor: pointer;
+      }
+
+      .send-btn:hover {
+        background: #304ed8;
+      }
+
+      /* ================= INFO CARDS ================= */
+
+      .info-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+        margin-bottom: 12px;
+      }
+
+      .info-card {
+        background: #f8f9ff;
+        border-radius: 8px;
+        padding: 13px;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.04);
+      }
+
+      .info-card h3 {
+        font-size: 11px;
+        margin-bottom: 7px;
+      }
+
+      .info-card h3 i {
+        color: #ff4545;
+        margin-right: 5px;
+      }
+
+      .info-card p {
+        font-size: 8px;
+        color: #666;
+        line-height: 1.5;
+        margin-bottom: 5px;
+      }
+
+      .info-card ul {
+        list-style: none;
+      }
+
+      .info-card li {
+        font-size: 8px;
+        padding: 5px 0;
+        border-bottom: 1px solid #e5e5e5;
+      }
+
+      .info-card li:last-child {
+        border-bottom: none;
+      }
+
+      .info-card li i {
+        color: #4361ee;
+        font-size: 7px;
+        margin-right: 5px;
+      }
+
+      /* ================= NOTE ================= */
+
+      .note {
+        background: #f8f9ff;
+        border-radius: 7px;
+        padding: 10px;
+        font-size: 7px;
+        color: #777;
+        margin-bottom: 10px;
+      }
+
+      .note strong {
+        color: #333;
+      }
+
+      /* ================= MAP ================= */
+
+      .map {
+        width: 100%;
+        height: 230px;
+        border-radius: 8px;
+        overflow: hidden;
+        box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+      }
+
+      .map iframe {
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+
+      /* ================= RESPONSIVE ================= */
+
+      @media (max-width: 600px) {
+        .contact-page {
+          width: 92%;
+          padding-top: 20px;
+        }
+
+        .info-container {
+          grid-template-columns: 1fr;
+        }
+
+        .hours-row {
+          font-size: 10px;
+        }
+
+        .about-text {
+          font-size: 9px;
+        }
+
+        .map {
+          height: 200px;
+        }
+      }
+    </style> -->
+  </head>
+
+  <body>
+    <marquee
+      class="scro"
+      behavior="fly"
+      scrolla=""
+      direction=""
+      onmouseover="this.stop()"
+      onmouseout="this.start()"
+      style="background-color: red"
+    >
+      <h3
+        style="
+          height: 40px;
+          margin-top: 5px;
+
+          color: rgb(255, 255, 255);
+          font-family:
+            Khmer OS Koulen,
+            Segoe UI Variable Text;
+        "
+      >
+        Created by student Lim MengKheang | Teacher Ri Visan of SETEC Institute
+        | Web Development I | SX5 Group | 1st Year | Semester 2 | 24rd
+        Generation | Projact LMK Computer Mid Term
+      </h3>
+    </marquee>
+    <!-- logo -->
+    <div class="top-bar">
+      <div class="logo">
+        <img src="icon/LMK LOGO .png" alt="" />
+      </div>
+      <!-- navbar -->
+      <div class="navbar">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="Rog.html">ROG</a></li>
+          <li><a href="Msi.html">MSI</a></li>
+          <li><a href="Dell.html">DELL</a></li>
+          <li><a href="Other.html">OTHER</a></li>
+          <li><a href="Contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="translate">
+        <a href="Contact-kh.html"><img src="icon/kh-flag.jpg" /></a>
+        <a href="Contact.html"><img src="icon/English.jpg" /></a>
+      </div>
+    </div>
+    <div class="setec" align="center" >
+      <img src="icon/setec1.jpg" >
+    </div>
+    
+    <main class="contact-page">
+      <!-- OPERATING HOURS -->
+      <section class="hours">
+        <h2 class="title">Operating Hours</h2>
+
+        <div class="hours-row">
+          <span>Monday - Friday</span>
+          <span class="time">8:00 AM - 6:00 PM</span>
+        </div>
+
+        <div class="hours-row">
+          <span>Saturday</span>
+          <span class="time">8:00 AM - 12:00 PM</span>
+        </div>
+
+        <div class="hours-row">
+          <span>Sunday</span>
+          <span class="closed">Closed</span>
+        </div>
+      </section>
+
+      <!-- ABOUT US -->
+      <section class="about">
+        <h2 class="title">About Us</h2>
+
+        <!-- Change this image -->
+        <img src="icon/PF.jpg" alt="Profile" class="profile-img" />
+
+        <p class="about-name">I'm Lim Meng Kheang</p>
+
+        <p class="about-text">
+          Our store is a supplier of various electronic products such as ,
+          computers, and home appliances. We aim to provide high-quality
+          products at reasonable prices, along with excellent after-sales
+          service.
+        </p>
+
+        <a href="#question" class="contact-btn"> Contact Us </a>
+      </section>
+
+      <!-- SOCIAL MEDIA -->
+      <div class="social">
+        <a href="#">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+
+        <a href="#">
+          <i class="fa-brands fa-telegram"></i>
+        </a>
+
+        <a href="#">
+          <i class="fa-brands fa-tiktok"></i>
+        </a>
+
+        <a href="#">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+      </div>
+
+      <!-- CONTACT FORM -->
+      <!-- <section class="question-box" id="question">
+        <h3>Ask a Question</h3>
+
+        <form>
+          <div class="form-group">
+            <label>Name</label>
+            <input type="text" placeholder="Enter name" />
+          </div>
+
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="Enter email" />
+          </div>
+
+          <div class="form-group">
+            <label>Subject</label>
+
+            <select>
+              <option>Select</option>
+              <option>Computer</option>
+              <option>Phone</option>
+              <option>Tablet</option>
+              <option>Home Appliance</option>
+              <option>Other</option>
+            </select>
+          </div>
+
+          <div class="form-group">
+            <label>Message</label>
+
+            <textarea placeholder="Enter your Message"></textarea>
+          </div>
+
+          <button type="submit" class="send-btn">Send Message</button>
+        </form>
+      </section> -->
+
+      <!-- DELIVERY & CUSTOMER SERVICE -->
+      <div class="info-container">
+        <!-- DELIVERY -->
+        <div class="info-card">
+          <h3>
+            <i class="fa-solid fa-truck"></i>
+            Delivery
+          </h3>
+
+          <p>
+            We provide fast and reliable delivery to all locations throughout
+            Cambodia.
+          </p>
+
+          <ul>
+            <li>
+              <i class="fa-solid fa-check"></i>
+              Free delivery for orders over $50
+            </li>
+
+            <li>
+              <i class="fa-solid fa-check"></i>
+              Express delivery within 24 hours
+            </li>
+
+            <li>
+              <i class="fa-solid fa-check"></i>
+              Online order tracking
+            </li>
+          </ul>
+        </div>
+
+        <!-- CUSTOMER SERVICE -->
+        <div class="info-card">
+          <h3>
+            <i class="fa-solid fa-headset"></i>
+            Customer Service
+          </h3>
+
+          <p>
+            Our customer service team is available to help resolve any issues
+            you may have.
+          </p>
+
+          <ul>
+            <li>
+              <i class="fa-solid fa-check"></i>
+              24/7 phone support
+            </li>
+
+            <li>
+              <i class="fa-solid fa-check"></i>
+              Email and chat support
+            </li>
+
+            <li>
+              <i class="fa-solid fa-check"></i>
+              1-year product warranty
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- NOTE -->
+      <div class="note">
+        <strong>Note:</strong>
+        Customer service is available during working hours. Please send an email
+        for urgent issues outside business hours. We also provide 24/7 online
+        technical support for inquiries.
+      </div>
+
+      <!-- GOOGLE MAP -->
+      <div class="map">
+        <iframe
+          src="https://www.google.com/maps?q=Phnom%20Penh%20Cambodia&output=embed"
+          loading="lazy"
+        >
+        </iframe>
+      </div>
+    </main>
+
+    <!-- footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <!-- Logo -->
+        <div class="footer-box">
+          <h2>LMK Computer</h2>
+          <p>
+            Your trusted destination for laptops, computers, phones,
+            accessories, and gaming products at affordable prices.
+          </p>
+
+          <div class="social">
+            <a href="https://www.facebook.com/lim.mengkheang.96"
+              ><i class="fa-brands fa-facebook-f"></i
+            ></a>
+            <a href="#"><i class="fa-brands fa-telegram"></i></a>
+            <a href="#"><i class="fa-brands fa-youtube"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+
+        <!-- Links -->
+        <div class="footer-box">
+          <h3>Quick Links</h3>
+
+          <a href="#">Home</a>
+          <a href="#">ROG</a>
+          <a href="#">MSI</a>
+          <a href="#">DELL</a>
+          <a href="#">OTHER</a>
+          <a href="#">Contact</a>
+        </div>
+
+        <!-- Services -->
+        <div class="footer-box">
+          <h3>Customer Service</h3>
+
+          <a href="#">Warranty</a>
+          <a href="#">Shipping</a>
+          <a href="#">Returns</a>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms & Conditions</a>
+        </div>
+
+        <!-- Contact -->
+        <div class="footer-box">
+          <h3>Contact Us</h3>
+
+          <p>📍 Phnom Penh, Cambodia</p>
+          <p>📞 +855 8929 2546</p>
+          <p>✉ support@lmkcomputer.com</p>
+          <p>🕘 Mon - Sat : 8:00 AM - 6:00 PM</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">© 2026 LMK Computer. All Rights Reserved.</div>
+    </footer>
+  </body>
+</html>
